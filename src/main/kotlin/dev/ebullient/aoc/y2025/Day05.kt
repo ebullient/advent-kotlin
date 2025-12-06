@@ -7,10 +7,9 @@ import kotlin.text.toLong
 
 class Day05: Day<Day05.Inventory>() {
     override fun run() {
-        val day05 = Day05()
-        val input = day05.readFile("src/main/data/2025/day05.txt")
-        println("Day 05, part 1: ${day05.part1(input)}")
-        println("Day 05, part 1: ${day05.part2(input)}")
+        val input = readFile("src/main/data/2025/day05.txt")
+        println("Day 05, part 1: ${part1(input)}")
+        println("Day 05, part 1: ${part2(input)}")
     }
 
     override fun read(input: List<String>): Inventory {

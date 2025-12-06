@@ -6,10 +6,9 @@ import dev.ebullient.aoc.Point
 
 class Day04: Day<Grid>() {
     override fun run() {
-        val day04 = Day04()
-        val input = day04.readFile("src/main/data/2025/day04.txt")
-        println("Day 04, part 1: ${day04.fewerThanFour(input, false)}")
-        println("Day 04, part 2: ${day04.repeat(input)}")
+        val input = readFile("src/main/data/2025/day04.txt")
+        println("Day 04, part 1: ${fewerThanFour(input, false)}")
+        println("Day 04, part 2: ${repeat(input)}")
     }
 
     override fun read(input: List<String>): Grid {

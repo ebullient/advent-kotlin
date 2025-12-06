@@ -5,10 +5,9 @@ import kotlin.math.max
 
 class Day03: Day<List<String>>() {
     override fun run() {
-        val day03 = Day03()
-        val input = day03.readFile("src/main/data/2025/day03.txt")
-        println("Day 03, part 1: ${day03.part1(input)}")
-        println("Day 03, part 2: ${day03.part2(input)}")
+        val input = readFile("src/main/data/2025/day03.txt")
+        println("Day 03, part 1: ${part1(input)}")
+        println("Day 03, part 2: ${part2(input)}")
     }
 
     override fun read(input: List<String>): List<String> {
