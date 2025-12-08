@@ -38,10 +38,10 @@ fun Map<Point, Char>.toString(placeholder: Char, grid: Grid): String {
 }
 
 open class Grid() {
-    private val data: MutableMap<Point, Char> = mutableMapOf<Point, Char>()
+    private val data: MutableMap<Point, Char> = mutableMapOf()
     lateinit var bounds: Point
 
-    fun build(input: List<String>): Grid {
+    open fun build(input: List<String>): Grid {
         prebuild()
         input.forEachIndexed { row, r ->
             r.forEachIndexed { col, v ->
@@ -55,6 +55,12 @@ open class Grid() {
         return this
     }
 
+    fun copy(grid: Grid): Grid {
+        this.bounds = grid.bounds
+        this.data.putAll(grid.data)
+        return this
+    }
+
     open fun prebuild() {}
 
     open fun previsit(p: Point, v: Char): Boolean {
@@ -65,7 +71,7 @@ open class Grid() {
         data.entries.forEach { visit(it.key, it.value) }
     }
 
-    fun get(p: Point): Char {
+    operator fun get(p: Point): Char {
         return data[p] ?: ' '
     }
 
