@@ -1,7 +1,7 @@
 package dev.ebullient.aoc
 
 fun main(args: Array<String>) {
-    val year = args.getOrNull(0)?.toIntOrNull() ?: 2025
+    val year = args.getOrNull(0)?.toIntOrNull() ?: 2026
     val day = args.getOrNull(1)?.toIntOrNull() ?: 1
 
     runDay(year, day)
